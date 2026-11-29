@@ -1,0 +1,702 @@
+{
+  "MSState_YL_Cropped_0121": {
+    "split": "train",
+    "group": "train-000",
+    "sha256": "8e5dc532c7fd88c648329704e8b504fdb1349cdf4d7e421ea0ae888a19676e9f"
+  },
+  "MSState_YL_Cropped_0122": {
+    "split": "train",
+    "group": "train-000",
+    "sha256": "1bf588709a3e577b97dbfb0154a3694745779da6010044abf24fe90bb6466ee6"
+  },
+  "MSState_YL_Cropped_0123": {
+    "split": "train",
+    "group": "train-000",
+    "sha256": "06b2e91ac0b116d64035d4e50127b95523874f6db19a7af9fe1c18590134045a"
+  },
+  "MSState_YL_Cropped_0124": {
+    "split": "train",
+    "group": "train-000",
+    "sha256": "64558db0604e48cf88ee4d721aa7bcbb639f21f36761089d69f4a3723ff5dd62"
+  },
+  "MSState_YL_Cropped_0125": {
+    "split": "train",
+    "group": "train-000",
+    "sha256": "05c11f283ef2bd7aa4d0d17ad670f53638b6060fbcbfb1b08f2d5bc7176fe81b"
+  },
+  "MSState_YL_Cropped_0051": {
+    "split": "train",
+    "group": "train-001",
+    "sha256": "7b7acb3a4d711fb00cadf9b565fe47f5b6ea379d55c4f934c592cf2dbec5a05d"
+  },
+  "MSState_YL_Cropped_0052": {
+    "split": "train",
+    "group": "train-001",
+    "sha256": "6d17ee0112d758a632592e7c55e5dea1e8632cc91044a49963aecd6db2442cec"
+  },
+  "MSState_YL_Cropped_0053": {
+    "split": "train",
+    "group": "train-001",
+    "sha256": "c413646757d786c17a3152d9557db7fb158206cba2a22e87be05f010b34cb5b3"
+  },
+  "MSState_YL_Cropped_0054": {
+    "split": "train",
+    "group": "train-001",
+    "sha256": "634ba88cb59bc45c2ec3596df534dc1dba2c54c6e9ce985d2eb11c33a21887bf"
+  },
+  "MSState_YL_Cropped_0055": {
+    "split": "train",
+    "group": "train-001",
+    "sha256": "8e6833eca0971f1291e2e1b23e3761c8df7fad94759bdfc32a72d73ebe9657ce"
+  },
+  "MSState_YL_Cropped_0086": {
+    "split": "train",
+    "group": "train-002",
+    "sha256": "99cc14c8409d2f5b812394ef9222fd9ccdb4b07192e347174dd97c9b392b6d18"
+  },
+  "MSState_YL_Cropped_0087": {
+    "split": "train",
+    "group": "train-002",
+    "sha256": "ec3cb315fc00c3862f23d2e8bd1abdf44b6aa3003e682590186317380db4d3f1"
+  },
+  "MSState_YL_Cropped_0088": {
+    "split": "train",
+    "group": "train-002",
+    "sha256": "05235a49c43addbdd49ded0678c8d0c2f33f9f4cfee72da8b3f1966c8570fa7e"
+  },
+  "MSState_YL_Cropped_0089": {
+    "split": "train",
+    "group": "train-002",
+    "sha256": "e583b0283c103be2e211ebf7586201525277a39ed061b8a29f481ad6a1ddeffe"
+  },
+  "MSState_YL_Cropped_0090": {
+    "split": "train",
+    "group": "train-002",
+    "sha256": "dc0c14d94f9a4cdace7bbd6b861959101b2f9cb0100f00926aa6d2f1453c8dbf"
+  },
+  "MSState_YL_Cropped_0101": {
+    "split": "train",
+    "group": "train-003",
+    "sha256": "4554b395a7e0e5eb1c5528aeb9f1da8a6d74e1289ee0772aabd0b498502b2931"
+  },
+  "MSState_YL_Cropped_0102": {
+    "split": "train",
+    "group": "train-003",
+    "sha256": "61b3d27463731c0c5b1daa785f3dcf8a954e1aedd3bdd4231a1d5466d59203b5"
+  },
+  "MSState_YL_Cropped_0103": {
+    "split": "train",
+    "group": "train-003",
+    "sha256": "46354ec416226b9c6c991c59c18034081e928f73d3163f3eadfe4657d8aa3f6d"
+  },
+  "MSState_YL_Cropped_0104": {
+    "split": "train",
+    "group": "train-003",
+    "sha256": "1b20531ccede4fc34d7f65a6e21183f1af1a6896d4f2d7ab77787cb818db5e06"
+  },
+  "MSState_YL_Cropped_0105": {
+    "split": "train",
+    "group": "train-003",
+    "sha256": "b541b1f0ef9446b137b60f11b56521a86ad850eb3caf10fa5faafbd759e548fb"
+  },
+  "MSState_YL_Cropped_0041": {
+    "split": "train",
+    "group": "train-004",
+    "sha256": "aad27b11d180e3a0d336e9926f086a25387bc2e81284be88b799d7aa8e5be491"
+  },
+  "MSState_YL_Cropped_0042": {
+    "split": "train",
+    "group": "train-004",
+    "sha256": "94acae8533a6ec46eea5e9048b42aa86b417c02cd2a624a0901fa2baba1fe611"
+  },
+  "MSState_YL_Cropped_0043": {
+    "split": "train",
+    "group": "train-004",
+    "sha256": "4813c31d2f5422422a7b9e4a073ab32102ea20731063760b4a0ddb5b6cfdaed0"
+  },
+  "MSState_YL_Cropped_0044": {
+    "split": "train",
+    "group": "train-004",
+    "sha256": "e4a6e93ece2a191de008be486ac64c6f33f92022bbf595c97c66c7d93416cfa1"
+  },
+  "MSState_YL_Cropped_0045": {
+    "split": "train",
+    "group": "train-004",
+    "sha256": "ae6208e9488ec419e3384ab67b96e723a7a92dd527d73da432596c8c49ef37ef"
+  },
+  "MSState_YL_Cropped_0071": {
+    "split": "train",
+    "group": "train-005",
+    "sha256": "417de8487ecad01597df73ad4794cf3056a24ebd21fae10a5c1a4c3195ea76b1"
+  },
+  "MSState_YL_Cropped_0072": {
+    "split": "train",
+    "group": "train-005",
+    "sha256": "0dc530a6447b92c1f2cacd634a1f515cb27431f469ec2ce13265e19712dc2b38"
+  },
+  "MSState_YL_Cropped_0073": {
+    "split": "train",
+    "group": "train-005",
+    "sha256": "12487662fe0bd2f98744d9797b9755ddad5e57ce48f894f4d1f414d82a544d29"
+  },
+  "MSState_YL_Cropped_0074": {
+    "split": "train",
+    "group": "train-005",
+    "sha256": "b30ddf7c9db4d8f60e44ff00a62f782d23a59736cc2f8eea7df3c7b8b5a1482c"
+  },
+  "MSState_YL_Cropped_0075": {
+    "split": "train",
+    "group": "train-005",
+    "sha256": "6197b8594f5c8952190d14364822c8903b48a1f69b2acfde2bd63d8a2b3b8a5a"
+  },
+  "MSState_YL_Cropped_0036": {
+    "split": "train",
+    "group": "train-006",
+    "sha256": "eaf368dd3b3814dd5023e955eb56155b34d7812cbb42c2c0749bdb407e2df19d"
+  },
+  "MSState_YL_Cropped_0037": {
+    "split": "train",
+    "group": "train-006",
+    "sha256": "3c0e1526f099b29f3928b969a4f5f0d5033e311c12c56a151a3eb81f6bee2db4"
+  },
+  "MSState_YL_Cropped_0038": {
+    "split": "train",
+    "group": "train-006",
+    "sha256": "1110b1ad60d2fa843ced7b1ac93aa8180358aae4aae2a591c170bd242a8df4bd"
+  },
+  "MSState_YL_Cropped_0039": {
+    "split": "train",
+    "group": "train-006",
+    "sha256": "b6cf6f56579f2a9d0533e17a76b8160e004e7ff5595d3e3e3a77ae626e97dc56"
+  },
+  "MSState_YL_Cropped_0040": {
+    "split": "train",
+    "group": "train-006",
+    "sha256": "1368987bc64adf54348bb5a36979cc4d07c1c701a163f178874af5b5e8946931"
+  },
+  "MSState_YL_Cropped_0131": {
+    "split": "train",
+    "group": "train-007",
+    "sha256": "67cf50cf14587ead2eaae6de36e97e16326d3ad0f1e27cd5514382e6317636df"
+  },
+  "MSState_YL_Cropped_0132": {
+    "split": "train",
+    "group": "train-007",
+    "sha256": "c2c7b16bc322fa986e3ed2eb828448c310fc8c27a575b976f6425f80a8328025"
+  },
+  "MSState_YL_Cropped_0133": {
+    "split": "train",
+    "group": "train-007",
+    "sha256": "f885884a475216648aa4fe3289e383c7aab230e62b73ceb755169bf2fe472c9b"
+  },
+  "MSState_YL_Cropped_0134": {
+    "split": "train",
+    "group": "train-007",
+    "sha256": "597131bb98c4a8f23707f036f90779b3acacb5f5300622a9e8b9d590e1d5c8da"
+  },
+  "MSState_YL_Cropped_0135": {
+    "split": "train",
+    "group": "train-007",
+    "sha256": "da4eb52f48160f8a06eaa45a3b0673b0e91795f4be83033731be6ff2314df597"
+  },
+  "MSState_YL_Cropped_0061": {
+    "split": "train",
+    "group": "train-008",
+    "sha256": "ba454f66653dcecaf12629c0a344d234cb4d41dd8a30c81ad8ffac7b0d23998c"
+  },
+  "MSState_YL_Cropped_0062": {
+    "split": "train",
+    "group": "train-008",
+    "sha256": "a0c84eb32719c3ee2b0e711669894952abf2a89b832dc399fbf391e583067bb7"
+  },
+  "MSState_YL_Cropped_0063": {
+    "split": "train",
+    "group": "train-008",
+    "sha256": "517fb4d242fb141fa1bc8217c57e2835787bc9f473bf1aba6178f88670c53019"
+  },
+  "MSState_YL_Cropped_0064": {
+    "split": "train",
+    "group": "train-008",
+    "sha256": "019afa264ba26bdb4a358e32c22e3d17ec8bc9ea6f6658a3fea0178572e3223e"
+  },
+  "MSState_YL_Cropped_0065": {
+    "split": "train",
+    "group": "train-008",
+    "sha256": "8dde893104623192a1bfa78d9f542c63277be93f1cad5e6dfc19750ff3c50735"
+  },
+  "MSState_YL_Cropped_0017": {
+    "split": "train",
+    "group": "train-009",
+    "sha256": "b8f7aff2b3b8a58655b7ef0460637b0d51f70da889d611ed7fc152f5917720f5"
+  },
+  "MSState_YL_Cropped_0018": {
+    "split": "train",
+    "group": "train-009",
+    "sha256": "6634ecd79f31914846457e56feb36fc1d4b3ec9b1bf0b7451ee63f77d01780c4"
+  },
+  "MSState_YL_Cropped_0019": {
+    "split": "train",
+    "group": "train-009",
+    "sha256": "52f99ac95aad85cdd048c504cfb35c90997896bcfa11aaf5f51d2c2904f2e3f8"
+  },
+  "MSState_YL_Cropped_0020": {
+    "split": "train",
+    "group": "train-009",
+    "sha256": "1b2cf1630c22358063ad921e1795fd674d78776c8bbcadd424229664c616a616"
+  },
+  "MSState_YL_Cropped_0096": {
+    "split": "train",
+    "group": "train-010",
+    "sha256": "d48949c7be72d626ee331d10873bf653a9a9af9b7e24bd1c74cd1b75fbbcf5a5"
+  },
+  "MSState_YL_Cropped_0097": {
+    "split": "train",
+    "group": "train-010",
+    "sha256": "16e0db397f18845e9bf2505b9a6beaeed0533693dd08831c5d6471a95e1d03c5"
+  },
+  "MSState_YL_Cropped_0098": {
+    "split": "train",
+    "group": "train-010",
+    "sha256": "bcad10b0ea96e580ded78fdb55176f7e35bc669b14952993e3740fb6b9c21fdc"
+  },
+  "MSState_YL_Cropped_0099": {
+    "split": "train",
+    "group": "train-010",
+    "sha256": "1bc4e9224ba8d36847892acacb49483b72d87027f2eeaad520d718e33b642bac"
+  },
+  "MSState_YL_Cropped_0100": {
+    "split": "train",
+    "group": "train-010",
+    "sha256": "b9102132a26fce552a96be11acc6c3e2da29d4a1161fd2a3eb6375c5b061441b"
+  },
+  "MSState_YL_Cropped_0046": {
+    "split": "train",
+    "group": "train-011",
+    "sha256": "312941561560b33763dac55e2a643619579529e932a764bd59c5eb09c15f8856"
+  },
+  "MSState_YL_Cropped_0047": {
+    "split": "train",
+    "group": "train-011",
+    "sha256": "712a32f77d7e449ac76c710bb41318feba71adb32cf12f723b8fc312f8bad842"
+  },
+  "MSState_YL_Cropped_0048": {
+    "split": "train",
+    "group": "train-011",
+    "sha256": "22bb42b511b9e60ed03fa9e2ba2a103423c5efaafe50cb5d736580d82649acfa"
+  },
+  "MSState_YL_Cropped_0049": {
+    "split": "train",
+    "group": "train-011",
+    "sha256": "9d25ea6df018fb8af9f09a74e47eb9c64db49bbf1d7f65111442986b44b7ae79"
+  },
+  "MSState_YL_Cropped_0050": {
+    "split": "train",
+    "group": "train-011",
+    "sha256": "8d40ba28261ea27b8d2a7c23e0125efc8b9697c5e8be82e60e41384b3eeae6ff"
+  },
+  "MSState_YL_Cropped_0056": {
+    "split": "train",
+    "group": "train-012",
+    "sha256": "3ba451bdf03973b8d71794381495bb18150173b30270e042850a1c0191cc5766"
+  },
+  "MSState_YL_Cropped_0057": {
+    "split": "train",
+    "group": "train-012",
+    "sha256": "3a1758722909621dd99ab1fca6025f20b9cd0e77b94f8f60032d3d87febf4746"
+  },
+  "MSState_YL_Cropped_0058": {
+    "split": "train",
+    "group": "train-012",
+    "sha256": "e6e545748c7a14c185a70a81ecd3dcb61fc8b0564d7d1277cc618a2f71dcd259"
+  },
+  "MSState_YL_Cropped_0059": {
+    "split": "train",
+    "group": "train-012",
+    "sha256": "c6699c3f598e71971914253354709d9e99b301434be5a4d73919069d960669db"
+  },
+  "MSState_YL_Cropped_0060": {
+    "split": "train",
+    "group": "train-012",
+    "sha256": "f50757989175726170568fc0be879bc99c22487399e01ee04d89dab106557199"
+  },
+  "MSState_YL_Cropped_0001": {
+    "split": "train",
+    "group": "train-013",
+    "sha256": "df49eb043108db0a9e750fc6d514a8098132177316de5dc84b7c7dcde2841f87"
+  },
+  "MSState_YL_Cropped_0002": {
+    "split": "train",
+    "group": "train-013",
+    "sha256": "770ea6e82b52db79d0902bdd14f724683e579d85de4fbb14b23190f72f3d3ad6"
+  },
+  "MSState_YL_Cropped_0003": {
+    "split": "train",
+    "group": "train-013",
+    "sha256": "a90108a13de4bedbe330de36b32c4643d96c4f401f2cb47a3425a0bc7a07e0e6"
+  },
+  "MSState_YL_Cropped_0004": {
+    "split": "train",
+    "group": "train-013",
+    "sha256": "42dd4af0fc875737eecac7464b56a6772999fea7e68932c1fd9ff0d28d01041c"
+  },
+  "MSState_YL_Cropped_0005": {
+    "split": "train",
+    "group": "train-013",
+    "sha256": "07fa3e94e4c362a0560d146394d999b35baa399e553c9d8b188250290d173788"
+  },
+  "MSState_YL_Cropped_0011": {
+    "split": "train",
+    "group": "train-014",
+    "sha256": "d5fbb27e71f5cdf95748089cf348816c500a3cb90e91cc60a319b8ba7c85d81e"
+  },
+  "MSState_YL_Cropped_0012": {
+    "split": "train",
+    "group": "train-014",
+    "sha256": "81a420f762ef4d88b33a5c9b051e2f5fb5fd291b842bc536f6a1f52e3d7074dc"
+  },
+  "MSState_YL_Cropped_0013": {
+    "split": "train",
+    "group": "train-014",
+    "sha256": "0394c75c83485bf5fc0e4f19d988060ad42263efaff1bc7b8c618797ab08be76"
+  },
+  "MSState_YL_Cropped_0014": {
+    "split": "train",
+    "group": "train-014",
+    "sha256": "dd6a6d4dc4a8c09a7c04c201909dfd5d3b31ccbb4d123f5fe86782420ec842b0"
+  },
+  "MSState_YL_Cropped_0015": {
+    "split": "train",
+    "group": "train-014",
+    "sha256": "5d688e78a7791a62ba238f2821d2c193583c28969bfbb63f9fd91080b900f964"
+  },
+  "MSState_YL_Cropped_0116": {
+    "split": "train",
+    "group": "train-015",
+    "sha256": "7dfd97ba92c97e9c7b1386d49f207098a34427513ef3a9ad4109387c3ec183c0"
+  },
+  "MSState_YL_Cropped_0117": {
+    "split": "train",
+    "group": "train-015",
+    "sha256": "7913971f432d37884ca4dbc63da8e62327cbf71b60f15924cbf35d17d2619dd8"
+  },
+  "MSState_YL_Cropped_0118": {
+    "split": "train",
+    "group": "train-015",
+    "sha256": "3a6692fce77b8dcc0cd5f17767bb3eef42722a7aa44e610d636f49b4b59326c5"
+  },
+  "MSState_YL_Cropped_0119": {
+    "split": "train",
+    "group": "train-015",
+    "sha256": "003ebe1857deef042fe00e59d22962ca191982426271477aebd2c548ee5cb84d"
+  },
+  "MSState_YL_Cropped_0120": {
+    "split": "train",
+    "group": "train-015",
+    "sha256": "1d70bc92bfad7482bfd5f1d1f695e2ec746a5cd15d3b1528ff8d5de3e1b4b62c"
+  },
+  "MSState_YL_Cropped_0106": {
+    "split": "calibration",
+    "group": "calibration-000",
+    "sha256": "5c4a43e94b1a03ea2ee1d05e92088ba847b8c7edffad0a10f73058c245e2f2fc"
+  },
+  "MSState_YL_Cropped_0107": {
+    "split": "calibration",
+    "group": "calibration-000",
+    "sha256": "7a03fbad1bd4235a97ae1b86f134ff08a36227498202d1e9c0bbaa832d0a1fee"
+  },
+  "MSState_YL_Cropped_0108": {
+    "split": "calibration",
+    "group": "calibration-000",
+    "sha256": "0b3074bfb2cccfc21da8c8fd10752e8e23b4eea81d8e3188b1ff5a81438fa26e"
+  },
+  "MSState_YL_Cropped_0109": {
+    "split": "calibration",
+    "group": "calibration-000",
+    "sha256": "9f7e0f0f3a6abed35c487dcbe6dbc7ac3145fe32aa9c4de408eca230151d5d13"
+  },
+  "MSState_YL_Cropped_0110": {
+    "split": "calibration",
+    "group": "calibration-000",
+    "sha256": "7ccd2b0229919dce4c2adb03bf287e46a4ec453826ecf7493529a5aa9c89269c"
+  },
+  "MSState_YL_Cropped_0026": {
+    "split": "calibration",
+    "group": "calibration-001",
+    "sha256": "cf010465313f91b6e8e395a6b399ba8537817cab88d39b9467bd996db292d529"
+  },
+  "MSState_YL_Cropped_0027": {
+    "split": "calibration",
+    "group": "calibration-001",
+    "sha256": "8ca769d54b67f1f389ff4c0a32abf854405b1b2ab6e15a943289c9a607c46d93"
+  },
+  "MSState_YL_Cropped_0028": {
+    "split": "calibration",
+    "group": "calibration-001",
+    "sha256": "c039f66f34c4191933fb6bffd7f63bf1244b722dbc2b16f21c4da424cd2d7708"
+  },
+  "MSState_YL_Cropped_0029": {
+    "split": "calibration",
+    "group": "calibration-001",
+    "sha256": "b00101fa40f7111efbd389ca1de59bf2b783534e577687d42e8c6e4a36939c0f"
+  },
+  "MSState_YL_Cropped_0030": {
+    "split": "calibration",
+    "group": "calibration-001",
+    "sha256": "6b3d274b66f4bbb940a82f9de6d809b1c55dcb16070805f9aeadaac00d8d01f7"
+  },
+  "MSState_YL_Cropped_0021": {
+    "split": "calibration",
+    "group": "calibration-002",
+    "sha256": "7e2807eff549c59d63f804002b9d6ddde2e6020dd85f1791a682cd6e5449ab1a"
+  },
+  "MSState_YL_Cropped_0022": {
+    "split": "calibration",
+    "group": "calibration-002",
+    "sha256": "0222f68b0f2643b3dd58de4609ca1b38fa0a8bd69bd5b8be9da0b8b3a34531ce"
+  },
+  "MSState_YL_Cropped_0023": {
+    "split": "calibration",
+    "group": "calibration-002",
+    "sha256": "ec4cbd838108aec5b755a8e90183eccde964a452be1682afcd0145a6eaa32ebe"
+  },
+  "MSState_YL_Cropped_0024": {
+    "split": "calibration",
+    "group": "calibration-002",
+    "sha256": "d013bcde50893f8a29f1a57397a75aa7bd7394318ace8c9805b88c8e43ca3fad"
+  },
+  "MSState_YL_Cropped_0025": {
+    "split": "calibration",
+    "group": "calibration-002",
+    "sha256": "aa821fac4ad22ba80eeaf73ed4604a3b1076a003762efbe78a7199c4a90571a3"
+  },
+  "MSState_YL_Cropped_0111": {
+    "split": "calibration",
+    "group": "calibration-003",
+    "sha256": "1f68c6e8f06d6d7b25ff71432cf6abe9104e1640d3347bc8b74dffb4d66b8547"
+  },
+  "MSState_YL_Cropped_0112": {
+    "split": "calibration",
+    "group": "calibration-003",
+    "sha256": "865a2f8e7ccee9752e6216649e5ac4be13ea5ea9dc892ce1e88f8af272d382cc"
+  },
+  "MSState_YL_Cropped_0113": {
+    "split": "calibration",
+    "group": "calibration-003",
+    "sha256": "ea7f40d3f4df17a3ba587137cdd530edd47ecf7ded971f1ec10f921c8a533142"
+  },
+  "MSState_YL_Cropped_0114": {
+    "split": "calibration",
+    "group": "calibration-003",
+    "sha256": "9b1cb522e483d69d1f4f6826b0916ac5d3f6afb8157c1a92d6ab86d381485447"
+  },
+  "MSState_YL_Cropped_0115": {
+    "split": "calibration",
+    "group": "calibration-003",
+    "sha256": "7cade853162bec031cad2256563a3b8349708ee8a264d90aae0110a1e7becaae"
+  },
+  "MSState_YL_Cropped_0031": {
+    "split": "calibration",
+    "group": "calibration-004",
+    "sha256": "24a1563d92fbacf191677046393f47d8635c2e04e868a1c0464d8b030c172dba"
+  },
+  "MSState_YL_Cropped_0032": {
+    "split": "calibration",
+    "group": "calibration-004",
+    "sha256": "0931e566592e44e863b1bd64714427947034883029f45aced6d845456d45513d"
+  },
+  "MSState_YL_Cropped_0033": {
+    "split": "calibration",
+    "group": "calibration-004",
+    "sha256": "d91e44af476da7bd2589f2c83ca93a5195923df756645e8d304c780f517c0e28"
+  },
+  "MSState_YL_Cropped_0034": {
+    "split": "calibration",
+    "group": "calibration-004",
+    "sha256": "030b485bcab15e5ac06de29682aa82afba6f9520d80b2e3123060995e3327399"
+  },
+  "MSState_YL_Cropped_0035": {
+    "split": "calibration",
+    "group": "calibration-004",
+    "sha256": "3a8261b0ffa6fdf954cc0ad0ccdf24b85fc552ebc72c01dfe33d4a0e5e1c8e7d"
+  },
+  "MSState_YL_Cropped_0076": {
+    "split": "calibration",
+    "group": "calibration-005",
+    "sha256": "10df2575d9395dc80c0d190a7f7dc47cc80331b87f1caa0b961455a5f07a3664"
+  },
+  "MSState_YL_Cropped_0077": {
+    "split": "calibration",
+    "group": "calibration-005",
+    "sha256": "96fca65c81750f996b75190a828ee90f72901a9a72188b505a60fa3c3bcb42d2"
+  },
+  "MSState_YL_Cropped_0078": {
+    "split": "calibration",
+    "group": "calibration-005",
+    "sha256": "d6e3b33571d2ec28b4aa4206f9855de67e0f72100e477da0a64eff81cc4b008a"
+  },
+  "MSState_YL_Cropped_0079": {
+    "split": "calibration",
+    "group": "calibration-005",
+    "sha256": "3a2f4a741e4c950c1552903ac669109da8f9999cdd80efef0f0c610ed29ed095"
+  },
+  "MSState_YL_Cropped_0080": {
+    "split": "calibration",
+    "group": "calibration-005",
+    "sha256": "d7d0234d738b6a9886c919c641c4dc16aca64a4cae8abcea9eb21669288dad57"
+  },
+  "MSState_YL_Cropped_0126": {
+    "split": "test",
+    "group": "test-000",
+    "sha256": "d97abff613ebbcdacea737d466de32f9dae83c8439854ac520864f7a2cbb35e0"
+  },
+  "MSState_YL_Cropped_0127": {
+    "split": "test",
+    "group": "test-000",
+    "sha256": "cabebc54dcc82b6f54fc261aca686dcc381b391ba651aa089336ce5ef3a8d30c"
+  },
+  "MSState_YL_Cropped_0128": {
+    "split": "test",
+    "group": "test-000",
+    "sha256": "d778820c30c05ae31ea76b0133361581c558881e4c1b54ae116ddc9f5d60bd64"
+  },
+  "MSState_YL_Cropped_0129": {
+    "split": "test",
+    "group": "test-000",
+    "sha256": "c58a768630545a115e2fed3b356a3f1ed8331fb81c304a214bc0dd67c7162b00"
+  },
+  "MSState_YL_Cropped_0130": {
+    "split": "test",
+    "group": "test-000",
+    "sha256": "91ab05c1ab175537342df5e2432a78b12a3a655192cf2013b662efb4a576ed13"
+  },
+  "MSState_YL_Cropped_0006": {
+    "split": "test",
+    "group": "test-001",
+    "sha256": "f5c9b9f708c7a5dd4b98bbbdb03a60c7bc4cd6cdad77fdfcc9b3e0c77be171da"
+  },
+  "MSState_YL_Cropped_0007": {
+    "split": "test",
+    "group": "test-001",
+    "sha256": "3fe0aa4c47619d0d6f46b92298b91958d63e11a65ad5242c9f07005bb67317e9"
+  },
+  "MSState_YL_Cropped_0008": {
+    "split": "test",
+    "group": "test-001",
+    "sha256": "c32e1781b5a31c06308278011eef3c9e950e8f338a606f65930ac2a9f25277c8"
+  },
+  "MSState_YL_Cropped_0009": {
+    "split": "test",
+    "group": "test-001",
+    "sha256": "ff526cd4a3ac61b9a5de0fd619bb317ac653fae6940a55318103e515d2e59514"
+  },
+  "MSState_YL_Cropped_0010": {
+    "split": "test",
+    "group": "test-001",
+    "sha256": "8c93984b267057154a69de2e1bafcec3b4b2dd69f01fded8790b45c3c89b0ffe"
+  },
+  "MSState_YL_Cropped_0081": {
+    "split": "test",
+    "group": "test-002",
+    "sha256": "cc52eaf793111dcb5de5501508897194bcfb67aefa30ca71138b88f0d0abd382"
+  },
+  "MSState_YL_Cropped_0082": {
+    "split": "test",
+    "group": "test-002",
+    "sha256": "e172397900bcf23b042764305f957c88268b9127a58d66283cf923e66d41b5ab"
+  },
+  "MSState_YL_Cropped_0083": {
+    "split": "test",
+    "group": "test-002",
+    "sha256": "1a7cf67841408472268aa043a84d8b62f62d42b2591b18d8752e9811d03b45cb"
+  },
+  "MSState_YL_Cropped_0084": {
+    "split": "test",
+    "group": "test-002",
+    "sha256": "72a96fea4fef1809de220ac83c588e62c49dd74571178306e6741fb48088618a"
+  },
+  "MSState_YL_Cropped_0085": {
+    "split": "test",
+    "group": "test-002",
+    "sha256": "9d032a0a41f1d163185566fa882c2e1ea501b9a98935aeb051ce5ca365198a26"
+  },
+  "MSState_YL_Cropped_0066": {
+    "split": "test",
+    "group": "test-003",
+    "sha256": "e763dd5917241ad6ee953c49870968808f8bdbbe235d1f1a4e7f063784a6a25f"
+  },
+  "MSState_YL_Cropped_0067": {
+    "split": "test",
+    "group": "test-003",
+    "sha256": "c48f7674587e7b2053dce4f7cafdb405dab19667f2ada96db98935d7e432fbbe"
+  },
+  "MSState_YL_Cropped_0068": {
+    "split": "test",
+    "group": "test-003",
+    "sha256": "6e90fe0c09cf9b8ae65ef5e9016dfce65d3d02d989499b9ee076e56fa61e88ce"
+  },
+  "MSState_YL_Cropped_0069": {
+    "split": "test",
+    "group": "test-003",
+    "sha256": "8b3cfe1cb511720d7e9d1c33a5c9893a5e90c4439d94eb7990e812802408a20b"
+  },
+  "MSState_YL_Cropped_0070": {
+    "split": "test",
+    "group": "test-003",
+    "sha256": "3ddb982d7a7a9fdd41444d7e577ee000a6ea322d5ae35a8880dbbf460b3a2116"
+  },
+  "MSState_YL_Cropped_0091": {
+    "split": "test",
+    "group": "test-004",
+    "sha256": "1501f3a109265441231192f8fcbf9af49d0dce0d7bf790bb4a734bccc5487782"
+  },
+  "MSState_YL_Cropped_0092": {
+    "split": "test",
+    "group": "test-004",
+    "sha256": "ad31b3d741217f990e36d35617052e5b07a94b3dcd4b23061bd9e31c20eac39b"
+  },
+  "MSState_YL_Cropped_0093": {
+    "split": "test",
+    "group": "test-004",
+    "sha256": "a5060213770008c81f5838b16e80b2b898f9a29cae0c78ccfa908be39ad120cc"
+  },
+  "MSState_YL_Cropped_0094": {
+    "split": "test",
+    "group": "test-004",
+    "sha256": "f9a146229f9a04f8d8cda0b7194e5a985fe0297bd4bc128dc705643ca6f3f22c"
+  },
+  "MSState_YL_Cropped_0095": {
+    "split": "test",
+    "group": "test-004",
+    "sha256": "4aa371c3e6932c537ae502de3fa41873c0ad67e08402ce2db1a5e0d2a18aa941"
+  },
+  "MSU_Josh_Cropped_0001": {
+    "split": "source_check",
+    "group": "source_check-000",
+    "sha256": "29fb37080d8010fd294b36521992c68e5d0589ac2551aceb1a7868277bc57a1a"
+  },
+  "MSU_Josh_Cropped_0002": {
+    "split": "source_check",
+    "group": "source_check-000",
+    "sha256": "29e47cc50079734e842fad064526177a3b5e91fce8c53864aa01ab4e7ca21438"
+  },
+  "MSU_Josh_Cropped_0003": {
+    "split": "source_check",
+    "group": "source_check-000",
+    "sha256": "b80239d016f6bf37ed67eb14ce19e4d1babb829a2b293f954dcb9c44a159e1b0"
+  },
+  "MSU_Josh_Cropped_0004": {
+    "split": "source_check",
+    "group": "source_check-000",
+    "sha256": "a1345cb4a4532d26c9549f210deec6414314282728a606ee02e42df721d252bc"
+  },
+  "MSU_Josh_Cropped_0005": {
+    "split": "source_check",
+    "group": "source_check-000",
+    "sha256": "86ee22154c865ef4983c5888e877c567058607732aa5688146a6559c76a0f0e1"
+  },
+  "MSU_Josh_Cropped_0006": {
+    "split": "source_check",
+    "group": "source_check-001",
+    "sha256": "8f2b89a8b208974720d78a5a9e4aa5daa7a0607bb1de74316abbf088ab4ead6b"
+  }
+}

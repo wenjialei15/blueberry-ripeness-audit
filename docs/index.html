@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="用公开田间照片检验蓝莓成熟果比例估计、遮挡漏检和人工复核规则。">
+<title>蓝莓成熟果比例 · 遮挡评估</title><link rel="stylesheet" href="style.css"><script src="data.js" defer></script><script src="app.js" defer></script></head>
+<body><header class="wrap mast"><a href="./" class="brand">蓝莓成熟度实验</a><nav aria-label="页面导航"><a href="#results">结果</a><a href="#cases">图像案例</a><a href="#method">实验方法</a></nav></header>
+<main class="wrap">
+<section class="hero"><p class="eyebrow">农产品机器视觉 · BlueberryDCM</p><h1>叶片遮住果实，<br>成熟果比例会偏多少？</h1><p>用真实田间照片比较两种检测基线，测量遮挡漏检，并检验人工复核值不值得。</p></section>
+<p id="status" role="status">正在载入实验结果…</p><noscript><p>启用 JavaScript 可切换标注及检测框。<a href="results.json">查看结果数据</a></p></noscript>
+<div id="report" hidden>
+  <section id="results"><div class="section-head"><h2>留出集结果</h2><a href="results.json" download>下载逐图数据</a></div><p id="split" class="muted"></p><div id="headline" class="cards"></div>
+  <div class="duo"><div class="panel"><h3>遮挡与漏检</h3><div id="bars"></div><p class="muted">匹配采用 IoU ≥ 0.50。同一真值框最多匹配一次。</p></div><div class="panel"><h3>人工复核</h3><div id="review"></div><p class="muted">复核规则由校准集确定，测试只用于评分。</p></div></div>
+  <p id="paired" class="muted"></p><p id="external" class="muted"></p></section>
+  <section id="cases"><div class="section-head"><h2>图像案例</h2></div><div class="case panel"><div class="case-data"><label for="photo">留出照片</label><select id="photo"></select><fieldset><legend>图像标记</legend><label><input type="radio" name="overlay" value="truth" checked> 人工标注</label><label><input type="radio" name="overlay" value="prediction"> 检测结果</label><label><input type="radio" name="overlay" value="plain"> 原图</label></fieldset><p id="case-info" aria-live="polite"></p><p id="legend" class="muted"></p><small>案例照片按 CC BY-NC 4.0 使用，原始数据来自 Lu / BlueberryDCM。<a href="https://doi.org/10.5281/zenodo.14002517">数据出处</a></small></div><canvas id="photo-canvas" role="img" aria-label="蓝莓田间照片与边界框"></canvas></div></section>
+  <section id="method"><div class="section-head"><h2>实验方法</h2><a href="https://github.com/wenjialei15/blueberry-ripeness-audit">GitHub</a></div><div class="duo"><div class="panel"><h3>统一候选框</h3><p>同一多尺度候选检测流程，分别用颜色与颜色加周边纹理特征给候选框分类。用校准集选阈值，按照片计算比例误差。</p></div><div class="panel"><h3>目标和范围</h3><p>成熟果比例仅对应照片中被标注的果实。近邻编号和近重复照片成组切分。全国或辽宁实地表现需要另做验证。</p></div></div></section>
+</div></main></body></html>
